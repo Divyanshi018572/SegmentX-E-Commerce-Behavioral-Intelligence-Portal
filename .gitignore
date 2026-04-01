@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Data Files (Keep processed data for deployment, but exclude raw source if large)
+# data/raw/
+*.zip
+*.csv
+!data/processed/*.csv
+!outputs/*.csv
+
+# Models
+# !models/*.pkl
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
